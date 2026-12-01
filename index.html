@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Ali Deniz Tartma — Açık kaynak geliştirici</title>
-  <meta name="description" content="Ali Deniz Tartma: NASA F´Prime (4 PR), React ve MDN gibi projelere katkı veren 16 yaşında açık kaynak geliştirici. Katkılar, projeler ve iletişim.">
+  <meta name="description" content="Ali Deniz Tartma: NASA F´Prime (4 PR), Google Gemini, React ve MDN gibi projelere katkı veren 16 yaşında açık kaynak geliştirici. Katkılar, projeler ve iletişim.">
   <meta name="author" content="Ali Deniz Tartma">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#0a0d12" media="(prefers-color-scheme: dark)">
@@ -20,7 +20,7 @@
   <meta property="og:type" content="profile">
   <meta property="og:site_name" content="alideniz.me">
   <meta property="og:title" content="Ali Deniz Tartma — Açık kaynak geliştirici">
-  <meta property="og:description" content="NASA F´Prime, React ve MDN'e katkılar; GitCanvas ve Vessel Journal gibi bağımsız projeler.">
+  <meta property="og:description" content="NASA F´Prime, Google Gemini, React ve MDN'e katkılar; GitCanvas ve Vessel Journal gibi bağımsız projeler.">
   <meta property="og:url" content="https://alideniz.me/">
   <meta property="og:image" content="https://alideniz.me/og.png">
   <meta property="og:image:width" content="1200">
@@ -32,7 +32,7 @@
   <meta property="profile:last_name" content="Tartma">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Ali Deniz Tartma — Açık kaynak geliştirici">
-  <meta name="twitter:description" content="NASA F´Prime, React ve MDN'e katkılar; bağımsız açık kaynak projeler.">
+  <meta name="twitter:description" content="NASA F´Prime, Google Gemini, React ve MDN'e katkılar; bağımsız açık kaynak projeler.">
   <meta name="twitter:image" content="https://alideniz.me/og.png">
   <meta name="fediverse:creator" content="@aliden7z@mastodon.social">
 
@@ -281,6 +281,10 @@
     .contribution p { max-width: 46ch; margin: 10px 0 0; color: var(--muted); font-size: .92rem; }
     .contribution code { padding: 1px 6px; border-radius: 6px; background: var(--surface-2); color: var(--text); font: .82em "DM Mono", monospace; }
     .contribution .mark { position: absolute; top: 30px; right: 30px; color: var(--lime); font: .68rem "DM Mono", monospace; }
+    .contribution.wide { grid-column: 1 / -1; border-right: 0; }
+    .contribution.wide ~ .contribution:nth-child(odd) { border-right: 0; }
+    .contribution.wide ~ .contribution:nth-child(even) { border-right: 1px solid var(--line); }
+    .contribution .new { white-space: nowrap; padding: 2px 8px; border: 1px solid color-mix(in srgb, var(--cyan) 50%, var(--line)); border-radius: 999px; color: var(--cyan); }
 
 
     /* NASA F´Prime öne çıkan katkı */
@@ -384,7 +388,7 @@
       .contributions, .contact { grid-template-columns: 1fr; }
       .projects { grid-template-columns: 1fr; gap: 14px; }
       .project, .project.featured { grid-column: auto; }
-      .contribution:nth-child(odd) { border-right: 0; }
+      .contribution:nth-child(odd), .contribution.wide ~ .contribution:nth-child(even) { border-right: 0; }
       .feature { grid-template-columns: 1fr; padding: 22px 18px; gap: 18px; margin-bottom: 14px; border-radius: 18px; }
       .feature::before { display: none; }
       .feature-badge { margin-bottom: 12px; font-size: .62rem; }
@@ -400,6 +404,7 @@
       .feature-prs b { overflow: hidden; font-size: .84rem; white-space: nowrap; text-overflow: ellipsis; }
       .contribution a { padding: 24px 4px 26px; }
       .contribution .mark { right: 4px; top: 28px; }
+      .contribution.wide .meta { flex-wrap: wrap; padding-right: 28px; row-gap: 8px; }
       .project { min-height: 0; padding: 22px; }
       .project-foot { padding-top: 20px; }
       .footer { flex-direction: column; align-items: flex-start; }
@@ -434,7 +439,7 @@
         <div class="hero-copy">
           <p class="eyebrow">Ali Deniz Tartma</p>
           <h1 id="hero-title"><span data-i18n="hello" class="hello">Ben</span> Ali Deniz<span class="dot">.</span></h1>
-          <p class="hero-lede" data-i18n-html="lede">16 yaşında, 10. sınıf öğrencisiyim. <strong class="nw">NASA F´Prime</strong>, <strong>React</strong> ve <strong>MDN</strong> gibi projelere katkı veriyor, açık kaynak uygulamalar geliştiriyorum. Linux sistemleri, topluluklar ve küçük fikirleri çalışan araçlara dönüştürmek ilgimi çekiyor.</p>
+          <p class="hero-lede" data-i18n-html="lede">16 yaşında, 10. sınıf öğrencisiyim. <strong class="nw">NASA F´Prime</strong>, <strong class="nw">Google Gemini</strong>, <strong>React</strong> ve <strong>MDN</strong> gibi projelere katkı veriyor, açık kaynak uygulamalar geliştiriyorum. Linux sistemleri, topluluklar ve küçük fikirleri çalışan araçlara dönüştürmek ilgimi çekiyor.</p>
           <div class="hero-actions">
             <a class="button primary" href="https://github.com/alideniztartma" target="_blank" rel="noopener me"><span data-i18n="ctaGithub">GitHub'ıma bak</span> <span aria-hidden="true">↗</span></a>
             <a class="button secondary" href="#contributions"><span data-i18n="ctaContrib">Katkıları gör</span> <span aria-hidden="true">↓</span></a>
@@ -474,12 +479,20 @@
           </ol>
         </article>
         <ol class="contributions">
+          <li class="contribution wide">
+            <a href="https://github.com/google-gemini/cookbook/pull/1612" target="_blank" rel="noopener">
+              <span class="meta"><img class="contribution-logo" src="https://github.com/google-gemini.png?size=64" alt="" width="30" height="30" loading="lazy" decoding="async">GOOGLE / GEMINI COOKBOOK · PR #1612<span class="new" data-i18n="newTag">yeni · ara 2026</span></span>
+              <h3><span data-i18n="c6t">Gemini Cookbook dokümantasyon düzeltmeleri</span> <span class="arrow" aria-hidden="true">↗</span></h3>
+              <p data-i18n="c6d">Google'ın resmî Gemini API örnek ve rehber deposunda 4 dosyadaki 7 yazım ve büyük harf hatasını düzelttim.</p>
+              <span class="mark" aria-hidden="true">01</span>
+            </a>
+          </li>
           <li class="contribution">
             <a href="https://github.com/mdn/content/pull/43655" target="_blank" rel="noopener">
               <span class="meta"><img class="contribution-logo" src="https://github.com/mozilla.png?size=64" alt="" width="30" height="30" loading="lazy" decoding="async">MOZILLA / MDN · PR #43655</span>
               <h3><span data-i18n="c2t">RTT sözlüğü düzeltmeleri</span> <span class="arrow" aria-hidden="true">↗</span></h3>
               <p data-i18n="c2d">RTT sözlük maddesindeki hataları ve teknik tutarsızlıkları düzelttim.</p>
-              <span class="mark" aria-hidden="true">01</span>
+              <span class="mark" aria-hidden="true">02</span>
             </a>
           </li>
           <li class="contribution">
@@ -487,7 +500,7 @@
               <span class="meta"><img class="contribution-logo" src="https://github.com/facebook.png?size=64" alt="" width="30" height="30" loading="lazy" decoding="async">META / REACT · PR #36170</span>
               <h3><span data-i18n="c3t">Dokümantasyon iyileştirmeleri</span> <span class="arrow" aria-hidden="true">↗</span></h3>
               <p data-i18n-html="c3d"><code>DESIGN_GOALS</code> dokümantasyonunu iyileştirip yazım hatalarını düzelttim.</p>
-              <span class="mark" aria-hidden="true">02</span>
+              <span class="mark" aria-hidden="true">03</span>
             </a>
           </li>
           <li class="contribution">
@@ -495,7 +508,7 @@
               <span class="meta"><img class="contribution-logo" src="https://github.com/vinta.png?size=64" alt="" width="30" height="30" loading="lazy" decoding="async">AWESOME PYTHON · PR #3014</span>
               <h3><span data-i18n="c4t">SQLite yazım düzeltmesi</span> <span class="arrow" aria-hidden="true">↗</span></h3>
               <p data-i18n="c4d">Veritabanı sürücüleri bölümündeki SQLite yazımını düzelttim.</p>
-              <span class="mark" aria-hidden="true">03</span>
+              <span class="mark" aria-hidden="true">04</span>
             </a>
           </li>
           <li class="contribution">
@@ -503,7 +516,7 @@
               <span class="meta"><img class="contribution-logo" src="https://github.com/lingdojo.png?size=64" alt="" width="30" height="30" loading="lazy" decoding="async">LINGDOJO / KANA DOJO · PR #11373</span>
               <h3><span data-i18n="c5t">Japon kültürü ipucu</span> <span class="arrow" aria-hidden="true">↗</span></h3>
               <p data-i18n="c5d">Japonca öğrenme uygulamasına yeni bir kültürel görgü kuralı ipucu ekledim.</p>
-              <span class="mark" aria-hidden="true">04</span>
+              <span class="mark" aria-hidden="true">05</span>
             </a>
           </li>
         </ol>
@@ -683,12 +696,12 @@
       var copy = {
         tr: {
           title: "Ali Deniz Tartma — Açık kaynak geliştirici",
-          description: "Ali Deniz Tartma: NASA F´Prime (4 PR), React ve MDN gibi projelere katkı veren 16 yaşında açık kaynak geliştirici. Katkılar, projeler ve iletişim.",
+          description: "Ali Deniz Tartma: NASA F´Prime (4 PR), Google Gemini, React ve MDN gibi projelere katkı veren 16 yaşında açık kaynak geliştirici. Katkılar, projeler ve iletişim.",
           skip: "İçeriğe geç", homeLabel: "Ali Deniz Tartma ana sayfa", navLabel: "Ana menü",
           navContrib: "Katkılar", navProjects: "Projeler", navContact: "İletişim",
           langLabel: "Dili değiştir", themeLabel: "Temayı değiştir", themeText: "tema",
           hello: "Ben",
-          lede: "16 yaşında, 10. sınıf öğrencisiyim. <strong class='nw'>NASA F´Prime</strong>, <strong>React</strong> ve <strong>MDN</strong> gibi projelere katkı veriyor, açık kaynak uygulamalar geliştiriyorum. Linux sistemleri, topluluklar ve küçük fikirleri çalışan araçlara dönüştürmek ilgimi çekiyor.",
+          lede: "16 yaşında, 10. sınıf öğrencisiyim. <strong class='nw'>NASA F´Prime</strong>, <strong class='nw'>Google Gemini</strong>, <strong>React</strong> ve <strong>MDN</strong> gibi projelere katkı veriyor, açık kaynak uygulamalar geliştiriyorum. Linux sistemleri, topluluklar ve küçük fikirleri çalışan araçlara dönüştürmek ilgimi çekiyor.",
           ctaGithub: "GitHub'ıma bak", ctaContrib: "Katkıları gör",
           meta1: "NASA F´Prime katkıcısı", meta2: "linux", meta3: "Türkiye",
           toContrib: "Katkılarıma git", gridTitle: "Katkı ızgarası.", gridIntro: "Her kare bir gün. Renkli kareler birleştirilen PR'larım; birine dokun, detayı açılsın.",
@@ -701,6 +714,7 @@
           fBadge: "öne çıkan katkı", fCta: "NASA PR'larımı gör",
           fDesc: "NASA JPL'in açık kaynak uçuş yazılımı çatısı; Mars'taki Ingenuity helikopterinde de kullanıldı. Çatıya ve yer istasyonu aracı fprime-gds'e gönderdiğim 4 PR birleştirildi.", fSite: "Rozetleri NASA sitesinde gör",
           n1: "Python 3.10 uyumluluğu", n2: "Platform sayfasına derleme rozetleri", n3: "Port rehberinde yazım düzeltmeleri", n4: "Giriş dokümanı düzeltmeleri",
+          c6t: "Gemini Cookbook dokümantasyon düzeltmeleri", c6d: "Google'ın resmî Gemini API örnek ve rehber deposunda 4 dosyadaki 7 yazım ve büyük harf hatasını düzelttim.", newTag: "yeni · ara 2026",
           c5t: "Japon kültürü ipucu", c5d: "Japonca öğrenme uygulamasına yeni bir kültürel görgü kuralı ipucu ekledim.",
           c2t: "RTT sözlüğü düzeltmeleri", c2d: "RTT sözlük maddesindeki hataları ve teknik tutarsızlıkları düzelttim.",
           c3t: "Dokümantasyon iyileştirmeleri", c3d: "<code>DESIGN_GOALS</code> dokümantasyonunu iyileştirip yazım hatalarını düzelttim.",
@@ -717,12 +731,12 @@
         },
         en: {
           title: "Ali Deniz Tartma — Open-source developer",
-          description: "Ali Deniz Tartma: a 16-year-old open-source developer with 4 merged PRs to NASA F´Prime, plus React and MDN. Contributions, projects and contact.",
+          description: "Ali Deniz Tartma: a 16-year-old open-source developer with 4 merged PRs to NASA F´Prime, plus Google Gemini, React and MDN. Contributions, projects and contact.",
           skip: "Skip to content", homeLabel: "Ali Deniz Tartma home", navLabel: "Main menu",
           navContrib: "Contributions", navProjects: "Projects", navContact: "Contact",
           langLabel: "Change language", themeLabel: "Toggle theme", themeText: "theme",
           hello: "I'm",
-          lede: "I'm a 16-year-old 10th-grade student. I contribute to projects like <strong class='nw'>NASA F´Prime</strong>, <strong>React</strong> and <strong>MDN</strong>, and build open-source apps. I'm into Linux systems, communities, and turning small ideas into working tools.",
+          lede: "I'm a 16-year-old 10th-grade student. I contribute to projects like <strong class='nw'>NASA F´Prime</strong>, <strong class='nw'>Google Gemini</strong>, <strong>React</strong> and <strong>MDN</strong>, and build open-source apps. I'm into Linux systems, communities, and turning small ideas into working tools.",
           ctaGithub: "View my GitHub", ctaContrib: "See contributions",
           meta1: "NASA F´Prime contributor", meta2: "linux", meta3: "Türkiye",
           toContrib: "Go to contributions", gridTitle: "Contribution grid.", gridIntro: "Each square is a day. Colored squares are my merged PRs; tap one to see the details.",
@@ -735,6 +749,7 @@
           fBadge: "featured contribution", fCta: "See my NASA PRs",
           fDesc: "NASA JPL's open-source flight software framework, also used on the Ingenuity helicopter on Mars. Four of my PRs were merged into the framework and its ground data system, fprime-gds.", fSite: "See the badges on NASA's site",
           n1: "Python 3.10 compatibility", n2: "Build badges on the platforms page", n3: "Port guide typo fixes", n4: "Introduction doc fixes",
+          c6t: "Gemini Cookbook documentation fixes", c6d: "Fixed 7 typos and capitalization errors across 4 files in Google's official Gemini API examples and guides repository.", newTag: "new · dec 2026",
           c5t: "Japanese culture tip", c5d: "Added a new cultural etiquette tip to a Japanese learning app.",
           c2t: "RTT glossary fixes", c2d: "Fixed errors and technical inconsistencies in the RTT glossary entry.",
           c3t: "Documentation improvements", c3d: "Improved the <code>DESIGN_GOALS</code> documentation and fixed typos.",
