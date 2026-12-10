@@ -207,8 +207,6 @@
     .grid-wrap .grid-card { width: 100%; max-width: 520px; justify-self: end; }
     .grid-wrap h3 { margin: 0; font: 600 clamp(1.8rem, 3.4vw, 2.6rem)/1 "Bricolage Grotesque", sans-serif; letter-spacing: -.04em; }
     .grid-wrap p { max-width: 34ch; margin: 14px 0 0; color: var(--muted); }
-    .eyebrow { display: inline-flex; align-items: center; gap: 10px; margin: 0 0 22px; color: var(--muted); font: 500 .72rem "DM Mono", monospace; letter-spacing: .08em; text-transform: uppercase; }
-    .eyebrow::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--lime); box-shadow: 0 0 0 4px color-mix(in srgb, var(--lime) 18%, transparent); }
     .hero h1 {
       max-width: 11ch; margin: 0;
       font: 700 clamp(4rem, 10.5vw, 9.6rem)/.92 "Bricolage Grotesque", sans-serif;
@@ -384,7 +382,6 @@
       .top-link { display: none; }
       .hero { min-height: calc(100vh - 89px); min-height: calc(100svh - 89px); padding: 24px 0 12px; justify-content: space-between; }
       .hero-copy { margin: auto 0; }
-      .eyebrow { margin-bottom: 14px; }
       .hero-lede { margin-top: 18px; font-size: .97rem; line-height: 1.55; }
       .hero-actions { margin-top: 22px; gap: 8px; }
       .hero-actions .button { min-height: 44px; padding: 0 15px; font-size: .72rem; }
@@ -454,7 +451,6 @@
     <main id="main">
       <section class="hero" aria-labelledby="hero-title">
         <div class="hero-copy">
-          <p class="eyebrow">Ali Deniz Tartma</p>
           <h1 id="hero-title"><span data-i18n="hello" class="hello">Ben</span> Ali Deniz<span class="dot">.</span></h1>
           <p class="hero-lede" data-i18n-html="lede">16 yaşında, 10. sınıf öğrencisiyim. <strong class="nw">NASA F´Prime</strong>, <strong class="nw">Google Gemini</strong>, <strong>React</strong> ve <strong>MDN</strong> gibi projelere katkı veriyor, açık kaynak uygulamalar geliştiriyorum. Linux sistemleri, topluluklar ve küçük fikirleri çalışan araçlara dönüştürmek ilgimi çekiyor.</p>
           <div class="hero-actions">
