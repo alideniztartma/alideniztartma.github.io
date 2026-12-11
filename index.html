@@ -229,8 +229,6 @@
     .button:hover { transform: translateY(-2px); }
     .button.primary:hover { background: var(--lime); border-color: var(--lime); }
     .button.secondary:hover { background: var(--surface-2); border-color: var(--cyan); }
-    .hero-meta { display: flex; gap: 10px 22px; flex-wrap: wrap; margin: 32px 0 0; padding: 0; list-style: none; color: var(--faint); font: .7rem "DM Mono", monospace; letter-spacing: .03em; }
-    .hero-meta li::before { content: "/ "; color: var(--cyan); }
 
     /* Signal map */
     .grid-card {
@@ -245,14 +243,14 @@
     .grid-head span:first-child { color: var(--muted); }
     .grid-head span:last-child { color: var(--lime); }
     .grid-body { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px; }
-    .grid-days { display: grid; grid-template-rows: repeat(7, minmax(0, 1fr)); gap: 6px; align-items: center; color: var(--faint); font-size: .6rem; }
-    .grid-cells { display: grid; grid-template-rows: repeat(7, auto); grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 6px; }
-    .gc { display: block; aspect-ratio: 1; border-radius: 7px; }
+    .grid-days { display: grid; grid-template-rows: repeat(7, minmax(0, 1fr)); gap: 3px; align-items: center; color: var(--faint); font-size: .6rem; }
+    .grid-cells { display: grid; grid-template-rows: repeat(7, auto); grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 3px; }
+    .gc { display: block; aspect-ratio: 1; border-radius: 3px; }
     .gc.empty { background: color-mix(in srgb, var(--text) 7%, transparent); animation: wave 3.2s ease-in-out infinite; }
     button.gc { padding: 0; border: 0; cursor: pointer; background: var(--c); box-shadow: 0 0 16px color-mix(in srgb, var(--c) 35%, transparent); transition: transform .2s ease, box-shadow .2s ease; animation: pop .6s cubic-bezier(.16, 1, .3, 1) both; }
-    button.gc:hover { transform: scale(1.12); }
+    button.gc:hover { transform: scale(1.35); }
     button.gc[aria-pressed="true"] { box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px var(--c); }
-    .c-nasa { --c: var(--warm); } .c-react { --c: var(--violet); } .c-mdn { --c: var(--cyan); } .c-py { --c: var(--lime); } .c-kana { --c: var(--muted); }
+    .c-nasa { --c: var(--warm); } .c-react { --c: var(--violet); } .c-mdn { --c: var(--cyan); } .c-py { --c: var(--lime); } .c-kana { --c: var(--muted); } .c-google { --c: #7aa2ff; } .c-ms { --c: #4cc2ff; } .c-ai { --c: #e8a27a; } .c-other { --c: var(--text); }
     .grid-legend { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 14px; margin: 0; padding: 0; list-style: none; color: var(--muted); font-size: .62rem; }
     .grid-legend li { display: flex; align-items: center; gap: 6px; }
     .grid-legend li::before { content: ""; width: 9px; height: 9px; border-radius: 3px; background: var(--c); }
@@ -385,14 +383,13 @@
       .hero-lede { margin-top: 18px; font-size: .97rem; line-height: 1.55; }
       .hero-actions { margin-top: 22px; gap: 8px; }
       .hero-actions .button { min-height: 44px; padding: 0 15px; font-size: .72rem; }
-      .hero-meta { margin-top: 18px; }
       .hero-arrow { margin-top: 8px; flex: 0 0 auto; }
       #contributions { padding-top: 36px; }
       .grid-wrap { grid-template-columns: 1fr; gap: 20px; margin-top: 40px; }
       .hero h1 { font-size: clamp(3.6rem, 18vw, 6.6rem); }
       .grid-card { padding: 18px; }
-      .grid-cells, .grid-days { gap: 4px; }
-      .gc { border-radius: 5px; }
+      .grid-cells, .grid-days { gap: 2px; }
+      .gc { border-radius: 2px; }
       .section { padding: 44px 0; }
       .section-heading { margin-bottom: 24px; }
       .section-heading { display: block; }
@@ -422,7 +419,6 @@
       .footer { flex-direction: column; align-items: flex-start; }
     }
     @media (max-width: 900px) and (max-height: 600px) {
-      .hero-meta { display: none; }
       .hero h1 { font-size: clamp(3rem, 15vw, 4.4rem); }
     }
     @media (prefers-reduced-motion: reduce) {
@@ -457,11 +453,6 @@
             <a class="button primary" href="https://github.com/alideniztartma" target="_blank" rel="noopener me"><span data-i18n="ctaGithub">GitHub'ıma bak</span> <span aria-hidden="true">↗</span></a>
             <a class="button secondary" href="#contributions"><span data-i18n="ctaContrib">Katkıları gör</span> <span aria-hidden="true">↓</span></a>
           </div>
-          <ul class="hero-meta">
-            <li data-i18n="meta1">NASA F´Prime katkıcısı</li>
-            <li data-i18n="meta2">linux</li>
-            <li data-i18n="meta3">Türkiye</li>
-          </ul>
         </div>
           <a class="hero-arrow" href="#contributions" data-i18n-aria="toContrib" aria-label="Katkılarıma git"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3.5 6 L8 10.5 L12.5 6"/></svg></a>
       </section>
@@ -495,7 +486,7 @@
         <ol class="contributions">
           <li class="contribution wide">
             <a href="https://github.com/google-gemini/cookbook/pull/1612" target="_blank" rel="noopener">
-              <span class="meta"><img class="contribution-logo" src="https://github.com/google-gemini.png?size=64" alt="" width="30" height="30" loading="lazy" decoding="async">GOOGLE / GEMINI COOKBOOK · PR #1612<span class="new" data-i18n="newTag">yeni · ara 2026</span></span>
+              <span class="meta"><img class="contribution-logo" src="https://github.com/google-gemini.png?size=64" alt="" width="30" height="30" loading="lazy" decoding="async">GOOGLE / GEMINI COOKBOOK · PR #1612 <span class="new" data-i18n="newTag">yeni · ara 2026</span></span>
               <h3><span data-i18n="c6t">Gemini Cookbook dokümantasyon düzeltmeleri</span> <span class="arrow" aria-hidden="true">↗</span></h3>
               <p data-i18n="c6d">Google'ın resmî Gemini API örnek ve rehber deposunda 4 dosyadaki 7 yazım ve büyük harf hatasını düzelttim.</p>
               <span class="mark" aria-hidden="true">01</span>
@@ -540,80 +531,17 @@
             <p data-i18n="gridIntro">Her kare bir gün. Renkli kareler birleştirilen PR'larım; birine dokun, detayı açılsın.</p>
           </div>
           <div class="grid-card">
-            <div class="grid-head"><span data-i18n="mapTop">KATKI IZGARASI / MART–NİSAN 2026</span><span>8 PR · MERGED</span></div>
+            <div class="grid-head"><span id="grid-range">KATKI IZGARASI</span><span id="grid-count">PR · MERGED</span></div>
             <div class="grid-body">
               <div class="grid-days" aria-hidden="true"><span data-i18n="d1">Pzt</span><span></span><span data-i18n="d3">Çar</span><span></span><span data-i18n="d5">Cum</span><span></span><span data-i18n="d7">Paz</span></div>
               <div class="grid-cells" role="group" data-i18n-aria="mapLabel" aria-label="Birleştirilen PR'ların takvimi">
-                <span class="gc empty" style="animation-delay:0.00s"></span>
-                <span class="gc empty" style="animation-delay:0.09s"></span>
-                <span class="gc empty" style="animation-delay:0.18s"></span>
-                <span class="gc empty" style="animation-delay:0.27s"></span>
-                <span class="gc empty" style="animation-delay:0.36s"></span>
-                <span class="gc empty" style="animation-delay:0.45s"></span>
-                <span class="gc empty" style="animation-delay:0.54s"></span>
-                <span class="gc empty" style="animation-delay:0.09s"></span>
-                <span class="gc empty" style="animation-delay:0.18s"></span>
-                <span class="gc empty" style="animation-delay:0.27s"></span>
-                <span class="gc empty" style="animation-delay:0.36s"></span>
-                <span class="gc empty" style="animation-delay:0.45s"></span>
-                <span class="gc empty" style="animation-delay:0.54s"></span>
-                <span class="gc empty" style="animation-delay:0.63s"></span>
-                <span class="gc empty" style="animation-delay:0.18s"></span>
-                <span class="gc empty" style="animation-delay:0.27s"></span>
-                <span class="gc empty" style="animation-delay:0.36s"></span>
-                <span class="gc empty" style="animation-delay:0.45s"></span>
-                <span class="gc empty" style="animation-delay:0.54s"></span>
-                <span class="gc empty" style="animation-delay:0.63s"></span>
-                <span class="gc empty" style="animation-delay:0.72s"></span>
-                <span class="gc empty" style="animation-delay:0.27s"></span>
-                <span class="gc empty" style="animation-delay:0.36s"></span>
-                <span class="gc empty" style="animation-delay:0.45s"></span>
-                <span class="gc empty" style="animation-delay:0.54s"></span>
-                <span class="gc empty" style="animation-delay:0.63s"></span>
-                <span class="gc empty" style="animation-delay:0.72s"></span>
-                <span class="gc empty" style="animation-delay:0.81s"></span>
-                <button type="button" class="gc c-react" style="animation-delay:0.30s" aria-pressed="false" data-day="30" data-month="3" data-repo="react/react #36170" data-url="https://github.com/react/react/pull/36170" data-key="g1" aria-label="30 Mar 2026 · react/react #36170"></button>
-                <button type="button" class="gc c-nasa" style="animation-delay:0.42s" aria-pressed="false" data-day="31" data-month="3" data-repo="nasa/fprime #4924" data-url="https://github.com/nasa/fprime/pull/4924" data-key="g2" aria-label="31 Mar 2026 · nasa/fprime #4924"></button>
-                <button type="button" class="gc c-kana" style="animation-delay:0.54s" aria-pressed="false" data-day="1" data-month="4" data-repo="lingdojo/kana-dojo #11373" data-url="https://github.com/lingdojo/kana-dojo/pull/11373" data-key="g3" aria-label="1 Nis 2026 · lingdojo/kana-dojo #11373"></button>
-                <button type="button" class="gc c-py" style="animation-delay:0.66s" aria-pressed="false" data-day="2" data-month="4" data-repo="vinta/awesome-python #3014" data-url="https://github.com/vinta/awesome-python/pull/3014" data-key="g4" aria-label="2 Nis 2026 · vinta/awesome-python #3014"></button>
-                <span class="gc empty" style="animation-delay:0.72s"></span>
-                <span class="gc empty" style="animation-delay:0.81s"></span>
-                <span class="gc empty" style="animation-delay:0.90s"></span>
-                <button type="button" class="gc c-mdn" style="animation-delay:0.78s" aria-pressed="false" data-day="6" data-month="4" data-repo="mdn/content #43655" data-url="https://github.com/mdn/content/pull/43655" data-key="g5" aria-label="6 Nis 2026 · mdn/content #43655"></button>
-                <span class="gc empty" style="animation-delay:0.54s"></span>
-                <span class="gc empty" style="animation-delay:0.63s"></span>
-                <span class="gc empty" style="animation-delay:0.72s"></span>
-                <span class="gc empty" style="animation-delay:0.81s"></span>
-                <span class="gc empty" style="animation-delay:0.90s"></span>
-                <span class="gc empty" style="animation-delay:0.99s"></span>
-                <button type="button" class="gc c-nasa" style="animation-delay:0.90s" aria-pressed="false" data-day="13" data-month="4" data-repo="nasa/fprime-gds #294" data-url="https://github.com/nasa/fprime-gds/pull/294" data-key="g6" aria-label="13 Nis 2026 · nasa/fprime-gds #294"></button>
-                <button type="button" class="gc c-nasa" style="animation-delay:1.02s" aria-pressed="false" data-day="14" data-month="4" data-repo="nasa/fprime #5020" data-url="https://github.com/nasa/fprime/pull/5020" data-key="g7" aria-label="14 Nis 2026 · nasa/fprime #5020"></button>
-                <span class="gc empty" style="animation-delay:0.72s"></span>
-                <span class="gc empty" style="animation-delay:0.81s"></span>
-                <span class="gc empty" style="animation-delay:0.90s"></span>
-                <span class="gc empty" style="animation-delay:0.99s"></span>
-                <span class="gc empty" style="animation-delay:1.08s"></span>
-                <span class="gc empty" style="animation-delay:0.63s"></span>
-                <span class="gc empty" style="animation-delay:0.72s"></span>
-                <span class="gc empty" style="animation-delay:0.81s"></span>
-                <button type="button" class="gc c-nasa" style="animation-delay:1.14s" aria-pressed="true" data-day="23" data-month="4" data-repo="nasa/fprime #5045" data-url="https://github.com/nasa/fprime/pull/5045" data-key="g8" aria-label="23 Nis 2026 · nasa/fprime #5045"></button>
-                <span class="gc empty" style="animation-delay:0.99s"></span>
-                <span class="gc empty" style="animation-delay:1.08s"></span>
-                <span class="gc empty" style="animation-delay:1.17s"></span>
-                <span class="gc empty" style="animation-delay:0.72s"></span>
-                <span class="gc empty" style="animation-delay:0.81s"></span>
-                <span class="gc empty" style="animation-delay:0.90s"></span>
-                <span class="gc empty" style="animation-delay:0.99s"></span>
-                <span class="gc empty" style="animation-delay:1.08s"></span>
-                <span class="gc empty" style="animation-delay:1.17s"></span>
-                <span class="gc empty" style="animation-delay:1.26s"></span>
               </div>
             </div>
-            <ul class="grid-legend" aria-hidden="true"><li class="c-nasa">NASA</li><li class="c-react">React</li><li class="c-mdn">MDN</li><li class="c-py">Python</li><li class="c-kana">Kana Dojo</li></ul>
-            <a class="grid-info c-nasa" id="grid-info" href="https://github.com/nasa/fprime/pull/5045" target="_blank" rel="noopener">
-              <small><span id="gi-date">23 Nis 2026</span> · <span data-i18n="tapHint">kareye dokun</span></small>
-              <span class="repo" id="gi-repo">nasa/fprime #5045 ↗</span>
-              <b id="gi-title" data-i18n="g8">Platform sayfasına derleme rozetleri</b>
+            <ul class="grid-legend" id="grid-legend" aria-hidden="true"></ul>
+            <a class="grid-info c-nasa" id="grid-info" href="https://github.com/alideniztartma" target="_blank" rel="noopener">
+              <small><span id="gi-date">…</span> · <span data-i18n="tapHint">kareye dokun</span></small>
+              <span class="repo" id="gi-repo">github ↗</span>
+              <b id="gi-title"></b>
             </a>
           </div>
         </div>
@@ -717,18 +645,15 @@
           hello: "Ben",
           lede: "16 yaşında, 10. sınıf öğrencisiyim. <strong class='nw'>NASA F´Prime</strong>, <strong class='nw'>Google Gemini</strong>, <strong>React</strong> ve <strong>MDN</strong> gibi projelere katkı veriyor, açık kaynak uygulamalar geliştiriyorum. Linux sistemleri, topluluklar ve küçük fikirleri çalışan araçlara dönüştürmek ilgimi çekiyor.",
           ctaGithub: "GitHub'ıma bak", ctaContrib: "Katkıları gör",
-          meta1: "NASA F´Prime katkıcısı", meta2: "linux", meta3: "Türkiye",
           toContrib: "Katkılarıma git", gridTitle: "Katkı ızgarası.", gridIntro: "Her kare bir gün. Renkli kareler birleştirilen PR'larım; birine dokun, detayı açılsın.",
-          mapLabel: "Birleştirilen PR'ların takvimi", mapTop: "KATKI IZGARASI / MART–NİSAN 2026", tapHint: "kareye dokun",
-          d1: "Pzt", d3: "Çar", d5: "Cum", d7: "Paz", months: ["", "Oca", "Şub", "Mar", "Nis", "May"],
-          g1: "DESIGN_GOALS dokümantasyonu", g2: "Giriş dokümanı düzeltmeleri", g3: "Japon kültürü ipucu", g4: "SQLite yazım düzeltmesi",
-          g5: "RTT sözlüğü düzeltmeleri", g6: "Python 3.10 uyumluluğu", g7: "Port rehberinde yazım düzeltmeleri", g8: "Platform sayfasına derleme rozetleri",
+          mapLabel: "Birleştirilen PR'ların takvimi", mapTop: "KATKI IZGARASI", tapHint: "kareye dokun",
+          d1: "Pzt", d3: "Çar", d5: "Cum", d7: "Paz", months: ["Oca","Şub","Mar","Nis","May","Haz","Tem","Ağu","Eyl","Eki","Kas","Ara"], monthsLong: ["OCAK","ŞUBAT","MART","NİSAN","MAYIS","HAZİRAN","TEMMUZ","AĞUSTOS","EYLÜL","EKİM","KASIM","ARALIK"],
           contribTitle: "Katkılarım.", contribIntro: "Katkılar küçük başlayabilir. Her PR ile biraz daha öğreniyorum.",
           c1t: "Python 3.10 uyumluluğu", c1d: "<code>datetime.UTC</code> yerine <code>timezone.utc</code> kullanarak Python 3.10 uyumluluk hatasını giderdim.",
           fBadge: "öne çıkan katkı", fCta: "NASA PR'larımı gör",
           fDesc: "NASA JPL'in açık kaynak uçuş yazılımı çatısı; Mars'taki Ingenuity helikopterinde de kullanıldı. Çatıya ve yer istasyonu aracı fprime-gds'e gönderdiğim 5 PR birleştirildi.", fSite: "Düzenlediğim NASA sitesi",
           n5: "Kuyruk bellek tahsis kimliği ayarı", n1: "Python 3.10 uyumluluğu", n2: "Platform sayfasına derleme rozetleri", n3: "Port rehberinde yazım düzeltmeleri", n4: "Giriş dokümanı düzeltmeleri",
-          c6t: "Gemini Cookbook dokümantasyon düzeltmeleri", c6d: "Google'ın resmî Gemini API örnek ve rehber deposunda 4 dosyadaki 7 yazım ve büyük harf hatasını düzelttim.", newTag: "yeni · ara 2026",
+          c6t: "Gemini Cookbook dokümantasyon düzeltmeleri", c6d: "Google'ın resmî Gemini API örnek ve rehber deposunda 4 dosyadaki 7 yazım ve büyük harf hatasını düzelttim.", newTag: "yeni · aralık 2026",
           c5t: "Japon kültürü ipucu", c5d: "Japonca öğrenme uygulamasına yeni bir kültürel görgü kuralı ipucu ekledim.",
           c2t: "RTT sözlüğü düzeltmeleri", c2d: "RTT sözlük maddesindeki hataları ve teknik tutarsızlıkları düzelttim.",
           c3t: "Dokümantasyon iyileştirmeleri", c3d: "<code>DESIGN_GOALS</code> dokümantasyonunu iyileştirip yazım hatalarını düzelttim.",
@@ -745,19 +670,16 @@
         },
         en: {
           title: "Ali Deniz Tartma — Open-source developer",
-          description: "Ali Deniz Tartma: a 16-year-old open-source developer with 4 merged PRs to NASA F´Prime, plus Google Gemini, React and MDN. Contributions, projects and contact.",
+          description: "Ali Deniz Tartma: a 16-year-old open-source developer with 5 merged PRs to NASA F´Prime, plus Google Gemini, React and MDN. Contributions, projects and contact.",
           skip: "Skip to content", homeLabel: "Ali Deniz Tartma home", navLabel: "Main menu",
           navContrib: "Contributions", navProjects: "Projects", navContact: "Contact",
           langLabel: "Change language", themeLabel: "Toggle theme", themeText: "theme",
           hello: "I'm",
           lede: "I'm a 16-year-old 10th-grade student. I contribute to projects like <strong class='nw'>NASA F´Prime</strong>, <strong class='nw'>Google Gemini</strong>, <strong>React</strong> and <strong>MDN</strong>, and build open-source apps. I'm into Linux systems, communities, and turning small ideas into working tools.",
           ctaGithub: "View my GitHub", ctaContrib: "See contributions",
-          meta1: "NASA F´Prime contributor", meta2: "linux", meta3: "Türkiye",
           toContrib: "Go to contributions", gridTitle: "Contribution grid.", gridIntro: "Each square is a day. Colored squares are my merged PRs; tap one to see the details.",
-          mapLabel: "Calendar of merged PRs", mapTop: "CONTRIBUTION GRID / MAR–APR 2026", tapHint: "tap a square",
-          d1: "Mon", d3: "Wed", d5: "Fri", d7: "Sun", months: ["", "Jan", "Feb", "Mar", "Apr", "May"],
-          g1: "DESIGN_GOALS documentation", g2: "Introduction doc fixes", g3: "Japanese culture tip", g4: "SQLite spelling fix",
-          g5: "RTT glossary fixes", g6: "Python 3.10 compatibility", g7: "Port guide typo fixes", g8: "Build badges on the platforms page",
+          mapLabel: "Calendar of merged PRs", mapTop: "CONTRIBUTION GRID", tapHint: "tap a square",
+          d1: "Mon", d3: "Wed", d5: "Fri", d7: "Sun", months: ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"], monthsLong: ["JAN","FEB","MAR","APR","MAY","JUN","JUL","AUG","SEP","OCT","NOV","DEC"],
           contribTitle: "Contributions.", contribIntro: "Contributions can start small. Every PR teaches me a little more.",
           c1t: "Python 3.10 compatibility", c1d: "Fixed a Python 3.10 compatibility bug by using <code>timezone.utc</code> instead of <code>datetime.UTC</code>.",
           fBadge: "featured contribution", fCta: "See my NASA PRs",
@@ -788,8 +710,7 @@
         document.querySelectorAll("[data-i18n]").forEach(function (el) { el.textContent = t[el.dataset.i18n]; });
         document.querySelectorAll("[data-i18n-html]").forEach(function (el) { el.innerHTML = t[el.dataset.i18nHtml]; });
         document.querySelectorAll("[data-i18n-aria]").forEach(function (el) { el.setAttribute("aria-label", t[el.dataset.i18nAria]); });
-        var pressed = document.querySelector('.grid-cells button[aria-pressed="true"]');
-        if (pressed) document.getElementById("gi-date").textContent = pressed.dataset.day + " " + t.months[+pressed.dataset.month] + " 2026";
+        if (window.__renderGrid) window.__renderGrid();
         document.querySelectorAll("#lang-btn [data-lang]").forEach(function (el) {
           el.setAttribute("aria-current", el.dataset.lang === lang ? "true" : "false");
         });
@@ -810,23 +731,146 @@
       });
 
 
-      var info = document.getElementById("grid-info");
-      function showCell(btn) {
-        var t = copy[root.lang] || copy.tr;
-        document.querySelectorAll(".grid-cells button").forEach(function (b) { b.setAttribute("aria-pressed", b === btn ? "true" : "false"); });
-        info.className = "grid-info " + btn.className.split(" ").filter(function (c) { return c.indexOf("c-") === 0; })[0];
-        info.href = btn.dataset.url;
-        document.getElementById("gi-date").textContent = btn.dataset.day + " " + t.months[+btn.dataset.month] + " 2026";
-        document.getElementById("gi-repo").textContent = btn.dataset.repo + " ↗";
-        var title = document.getElementById("gi-title");
-        title.dataset.i18n = btn.dataset.key;
-        title.textContent = t[btn.dataset.key];
+      // Katkı ızgarası: birleştirilen PR'lar GitHub API'den otomatik çekilir.
+      // API'ye ulaşılamazsa aşağıdaki yedek liste gösterilir.
+      var GH_USER = "alideniztartma";
+      var EXCLUDE = [GH_USER + "/", "gain-station-13/"]; // kendi repoların ve listelenmeyecekler
+      var FALLBACK = [
+        ["2026-12-08", "nasa/fprime", 6476, "QueuedComponentBase: Allow setting the queue memory allocation identifier"],
+        ["2026-12-01", "google-gemini/cookbook", 1612, "docs: fix 7 typos and capitalization across 4 files"],
+        ["2026-04-23", "nasa/fprime", 5045, "doc: add build status badges for reference projects"],
+        ["2026-04-14", "nasa/fprime", 5020, "docs: fix typos and duplicated words in port patterns guide"],
+        ["2026-04-13", "nasa/fprime-gds", 294, "fix: replace datetime.UTC with timezone.utc for Python 3.10 compatibility"],
+        ["2026-04-06", "mdn/content", 43655, "docs: fix grammatical error and inconsistent ping output in RTT definition"],
+        ["2026-04-02", "vinta/awesome-python", 3014, "Fix SQLite casing in Database Drivers section"],
+        ["2026-04-01", "lingdojo/kana-dojo", 11373, "content: add new cultural etiquette tip #11363"],
+        ["2026-03-31", "nasa/fprime", 4924, "docs: fix double word and formatting in introduction"],
+        ["2026-03-30", "react/react", 36170, "docs: fix typos and improve abbreviation usage in DESIGN_GOALS.md"]
+      ].map(function (r) { return { date: r[0], repo: r[1], num: r[2], title: r[3] }; });
+      // Bilinen PR'ların Türkçe başlıkları (yoksa GitHub'daki başlık gösterilir)
+      var TR_TITLES = {
+        "nasa/fprime#6476": "Kuyruk bellek tahsis kimliği ayarı",
+        "google-gemini/cookbook#1612": "4 dosyada 7 yazım ve büyük harf düzeltmesi",
+        "nasa/fprime#5045": "Platform sayfasına derleme rozetleri",
+        "nasa/fprime#5020": "Port rehberinde yazım düzeltmeleri",
+        "nasa/fprime-gds#294": "Python 3.10 uyumluluğu",
+        "mdn/content#43655": "RTT sözlüğü düzeltmeleri",
+        "vinta/awesome-python#3014": "SQLite yazım düzeltmesi",
+        "lingdojo/kana-dojo#11373": "Japon kültürü ipucu",
+        "nasa/fprime#4924": "Giriş dokümanı düzeltmeleri",
+        "react/react#36170": "DESIGN_GOALS dokümantasyonu"
+      };
+      var GROUPS = [
+        ["nasa", "c-nasa", "NASA"], ["google", "c-google", "Google"], ["react", "c-react", "React"],
+        ["facebook", "c-react", "React"], ["mdn", "c-mdn", "MDN"], ["mozilla", "c-mdn", "MDN"],
+        ["microsoft", "c-ms", "Microsoft"], ["anthropic", "c-ai", "Anthropic"], ["openai", "c-other", "OpenAI"],
+        ["vinta", "c-py", "Python"], ["python", "c-py", "Python"], ["lingdojo", "c-kana", "Kana Dojo"]
+      ];
+      function groupOf(repo) {
+        var owner = repo.split("/")[0].toLowerCase();
+        for (var i = 0; i < GROUPS.length; i++) if (owner.indexOf(GROUPS[i][0]) === 0) return GROUPS[i];
+        return ["", "c-other", owner];
       }
-      document.querySelectorAll(".grid-cells button").forEach(function (b) {
-        b.addEventListener("click", function () { showCell(b); });
-        b.addEventListener("mouseenter", function () { showCell(b); });
-      });
+      function cleanTitle(t) { return t.replace(/^[a-z]+(\([^)]*\))?!?:\s*/i, "").trim().replace(/^./, function (c) { return c.toUpperCase(); }); }
 
+      var prs = FALLBACK, selectedKey = null;
+      var cellsEl = document.querySelector(".grid-cells"), info = document.getElementById("grid-info");
+
+      function ymd(d) { return d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2); }
+      function fmtDate(iso, t) { var p = iso.split("-"); return +p[2] + " " + t.months[+p[1] - 1] + " " + p[0]; }
+
+      function showCell(btn) {
+        var t = copy[root.lang] || copy.tr, pr = btn.__pr;
+        selectedKey = btn.dataset.key;
+        cellsEl.querySelectorAll("button").forEach(function (b) { b.setAttribute("aria-pressed", b === btn ? "true" : "false"); });
+        info.className = "grid-info " + groupOf(pr.repo)[1];
+        info.href = "https://github.com/" + pr.repo + "/pull/" + pr.num;
+        document.getElementById("gi-date").textContent = fmtDate(pr.date, t) + (pr.extra ? " · +" + pr.extra : "");
+        document.getElementById("gi-repo").textContent = pr.repo + " #" + pr.num + " ↗";
+        document.getElementById("gi-title").textContent = (root.lang === "tr" && TR_TITLES[pr.repo + "#" + pr.num]) || cleanTitle(pr.title);
+      }
+
+      function renderGrid() {
+        var t = copy[root.lang] || copy.tr;
+        if (!prs.length) return;
+        var byDay = {};
+        prs.forEach(function (pr) {
+          if (!byDay[pr.date]) { byDay[pr.date] = pr; pr.extra = 0; } else byDay[pr.date].extra++;
+        });
+        var dates = prs.map(function (p) { return p.date; }).sort();
+        var first = new Date(dates[0] + "T12:00:00"), today = new Date();
+        today.setHours(12, 0, 0, 0);
+        var start = new Date(first); start.setDate(start.getDate() - ((start.getDay() + 6) % 7)); // haftanın pazartesisi
+        var maxStart = new Date(today); maxStart.setDate(maxStart.getDate() - ((maxStart.getDay() + 6) % 7) - 52 * 7);
+        if (start < maxStart) start = maxStart; // en fazla 53 hafta
+        var frag = document.createDocumentFragment(), d = new Date(start), i = 0, latest = null, count = 0;
+        var end = new Date(today); end.setDate(end.getDate() + (6 - (end.getDay() + 6) % 7));
+        while (d <= end) {
+          var key = ymd(d), pr = byDay[key], el;
+          if (pr && d <= today) {
+            el = document.createElement("button");
+            el.type = "button";
+            el.className = "gc " + groupOf(pr.repo)[1];
+            el.dataset.key = key; el.__pr = pr;
+            el.style.animationDelay = (0.2 + count * 0.05).toFixed(2) + "s";
+            el.setAttribute("aria-label", fmtDate(key, t) + " · " + pr.repo + " #" + pr.num);
+            el.addEventListener("click", function () { showCell(this); });
+            el.addEventListener("mouseenter", function () { showCell(this); });
+            latest = el; count++;
+          } else {
+            el = document.createElement("span");
+            el.className = "gc empty";
+            if (d > today) el.style.opacity = ".25";
+            el.style.animationDelay = ((Math.floor(i / 7) + i % 7) * 0.04 % 1.6).toFixed(2) + "s";
+          }
+          frag.appendChild(el);
+          d.setDate(d.getDate() + 1); i++;
+        }
+        cellsEl.textContent = "";
+        cellsEl.appendChild(frag);
+
+        var shown = prs.filter(function (p) { return p.date >= ymd(start); });
+        var a = new Date(Math.max(first, start)), sameYear = a.getFullYear() === today.getFullYear();
+        document.getElementById("grid-range").textContent = t.mapTop + " / " + t.monthsLong[a.getMonth()] + (sameYear ? "" : " " + a.getFullYear()) + "–" + t.monthsLong[today.getMonth()] + " " + today.getFullYear();
+        document.getElementById("grid-count").textContent = shown.length + " PR · MERGED";
+
+        var seen = {}, legend = document.getElementById("grid-legend");
+        legend.textContent = "";
+        shown.forEach(function (p) {
+          var g = groupOf(p.repo);
+          if (seen[g[2]]) return; seen[g[2]] = 1;
+          var li = document.createElement("li"); li.className = g[1]; li.textContent = g[2]; legend.appendChild(li);
+        });
+
+        var target = (selectedKey && cellsEl.querySelector('button[data-key="' + selectedKey + '"]')) || latest;
+        if (target) showCell(target);
+      }
+      window.__renderGrid = renderGrid;
+
+      function useApi(items) {
+        var list = items.map(function (it) {
+          return { date: (it.pull_request && it.pull_request.merged_at || it.closed_at).slice(0, 10), repo: it.repository_url.replace(/.*\/repos\//, ""), num: it.number, title: it.title };
+        }).filter(function (p) {
+          var r = p.repo.toLowerCase();
+          return !EXCLUDE.some(function (x) { return r.indexOf(x) === 0; });
+        }).sort(function (a, b) { return a.date < b.date ? 1 : -1; });
+        if (list.length) { prs = list; renderGrid(); }
+      }
+
+      renderGrid();
+      var CACHE = "gh-prs-v1", cached = null;
+      try { cached = JSON.parse(read(CACHE) || "null"); } catch (e) {}
+      if (cached && Date.now() - cached.t < 3600e3) useApi(cached.items);
+      else if (window.fetch) {
+        fetch("https://api.github.com/search/issues?per_page=100&sort=updated&q=" + encodeURIComponent("author:" + GH_USER + " type:pr is:merged"), { headers: { Accept: "application/vnd.github+json" } })
+          .then(function (r) { if (!r.ok) throw r.status; return r.json(); })
+          .then(function (j) {
+            var items = j.items.map(function (it) { return { closed_at: it.closed_at, pull_request: { merged_at: it.pull_request && it.pull_request.merged_at }, repository_url: it.repository_url, number: it.number, title: it.title }; });
+            store(CACHE, JSON.stringify({ t: Date.now(), items: items }));
+            useApi(items);
+          })
+          .catch(function () { /* yedek liste kalır */ });
+      }
 
 
       var reveals = document.querySelectorAll(".reveal");
