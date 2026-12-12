@@ -1,0 +1,4 @@
+# GitHub Pages varsayılan olarak noktayla başlayan klasörleri yayınlamaz.
+# .well-known/assetlinks.json: ADT Music'in alideniz.me/mixtape linklerini doğrudan açabilmesi için.
+include:
+  - .well-known
