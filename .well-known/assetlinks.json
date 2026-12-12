@@ -1,0 +1,18 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.alideniz.adtmusic",
+      "sha256_cert_fingerprints": ["94:E9:28:25:72:41:08:70:09:6F:ED:0A:9F:B0:7A:8E:32:5C:D6:3C:71:66:FD:42:AA:B7:07:7F:2E:EA:37:EB"]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.alideniz.adtmusic.debug",
+      "sha256_cert_fingerprints": ["94:E9:28:25:72:41:08:70:09:6F:ED:0A:9F:B0:7A:8E:32:5C:D6:3C:71:66:FD:42:AA:B7:07:7F:2E:EA:37:EB"]
+    }
+  }
+]

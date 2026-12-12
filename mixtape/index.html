@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ADT Music · Mixtape daveti</title>
+  <meta name="description" content="Arkadaşın seni ADT Music'te Mixtape'e davet ediyor: ikinizin zevkinden ortak bir liste.">
+  <meta property="og:title" content="ADT Music · Mixtape daveti">
+  <meta property="og:description" content="İkinizin zevkinden ortak bir liste. Dokun, katıl.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#FF5A1F">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <style>
+    :root { --paper: #ffffff; --ink: #111111; --muted: #6b6b6b; --line: #e6e6e6; --accent: #FF5A1F; }
+    @media (prefers-color-scheme: dark) { :root { --paper: #0d0d0d; --ink: #f4f4f4; --muted: #9a9a9a; --line: #262626; } }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; background: var(--paper); color: var(--ink);
+      font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; display: flex; }
+    main { width: 100%; max-width: 440px; margin: auto; padding: 32px 24px 40px; }
+    .badge { width: 64px; height: 64px; background: var(--accent); display: grid; place-items: center; }
+    .badge svg { width: 36px; height: 36px; }
+    h1 { font-size: 40px; line-height: 1.05; letter-spacing: -0.03em; margin: 24px 0 12px; }
+    p { color: var(--muted); margin: 0 0 24px; }
+    .code { border: 1.5px solid var(--ink); padding: 18px; text-align: center; margin-bottom: 20px; }
+    .code small { display: block; font-size: 12px; letter-spacing: .12em; color: var(--muted); }
+    .code b { display: block; font-size: 44px; letter-spacing: .18em; font-family: ui-monospace, "DM Mono", monospace; }
+    a.btn { display: block; text-align: center; padding: 16px; font-weight: 700; letter-spacing: .06em;
+      text-transform: uppercase; font-size: 14px; text-decoration: none; margin-bottom: 10px; }
+    .primary { background: var(--accent); color: #fff; }
+    .ghost { border: 1.5px solid var(--ink); color: var(--ink); }
+    a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+    ol { color: var(--muted); padding-left: 20px; margin: 24px 0 0; border-top: 1px solid var(--line); padding-top: 18px; }
+    .err { color: var(--accent); font-weight: 600; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="badge" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M3 5.5h18v13H3z"/><circle cx="8" cy="10.7" r="1.8"/><circle cx="16" cy="10.7" r="1.8"/><path d="M7 18.5l2-3h6l2 3"/></svg>
+    </div>
+    <h1>Mixtape'e davet edildin.</h1>
+    <p id="lead">İkinizin en çok dinlediklerinden ortak bir liste ve uyum yüzdeniz. Her gün yenilenir.</p>
+
+    <div class="code" id="codebox" hidden>
+      <small>DAVET KODU</small>
+      <b id="code">······</b>
+    </div>
+
+    <a class="btn primary" id="open" href="#">ADT Music'te aç</a>
+    <a class="btn ghost" href="https://github.com/alideniztartma/adt-music/releases/latest">ADT Music'i indir</a>
+
+    <ol>
+      <li>ADT Music yüklü değilse önce indir ve kur.</li>
+      <li>"ADT Music'te aç"a dokun. Açılmazsa uygulamada <b>Kütüphane → Mixtape → Koda katıl</b> ile kodu gir.</li>
+      <li>Hesabın yoksa uygulama önce hesap açtırır, sonra kendiliğinden katılırsın.</li>
+    </ol>
+  </main>
+  <script>
+    (function () {
+      var params = new URLSearchParams(location.search);
+      var raw = (params.get('k') || '').toUpperCase();
+      var ok = /^[A-HJ-NP-Z2-9]{6}$/.test(raw);
+      var open = document.getElementById('open');
+      if (!ok) {
+        document.getElementById('lead').innerHTML = '<span class="err">Bu davet linki eksik ya da bozuk.</span> Arkadaşından linki yeniden göndermesini iste.';
+        open.hidden = true;
+        return;
+      }
+      document.getElementById('codebox').hidden = false;
+      document.getElementById('code').textContent = raw;
+      var fallback = encodeURIComponent('https://github.com/alideniztartma/adt-music/releases/latest');
+      var isAndroid = /Android/i.test(navigator.userAgent);
+      // Android: intent:// uygulamayı açar, yüklü değilse indirme sayfasına düşer
+      open.href = isAndroid
+        ? 'intent://blend/' + raw + '#Intent;scheme=adtmusic;package=com.alideniz.adtmusic;S.browser_fallback_url=' + fallback + ';end'
+        : 'adtmusic://blend/' + raw;
+    })();
+  </script>
+</body>
+</html>
