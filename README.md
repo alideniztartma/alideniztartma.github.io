@@ -2,10 +2,10 @@
 
 Ali Deniz Tartma'nın kişisel sitesi. Derleme adımı yok, GitHub Pages üzerinde doğrudan çalışır.
 
-- `index.html`: sayfa, metinler (TR/EN) ve kaydırma. Her bölümün `data-v` değeri hangi deniz sahnesini kullandığını söyler.
-- `js/deniz.js`: gerçek zamanlı 3D deniz, tekne, robot ve su altı. Renk, güneş ve kamera ayarları `G` nesnesinde.
+- `index.html`: sayfa, metinler (TR/EN), kaydırma ve tema düğmesi
+- `js/deniz.js`: gökyüzünden dibe tek parça, gerçek zamanlı 3D deniz. Gündüz ve gece renkleri `TEMA` dizisinde.
 - `js/three.*.min.js`: three.js 0.180 (MIT)
-- `film/`: ekran kartını kullanamayan cihazlar için aynı sahnelerin hazır video ve resimleri
+- `film/`: ekran kartını kullanamayan cihazlar için aynı denizin hazır resimleri (`gunduz-*` açık tema, `gece-*` koyu tema, `-dik` telefon)
 - `fonts/`: Bricolage Grotesque, Manrope, DM Mono (OFL)
 - `mixtape/`, `.well-known/`: ADTMusic davet bağlantıları
 
