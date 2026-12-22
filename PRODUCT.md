@@ -16,7 +16,7 @@ alideniz.me is Ali Deniz Tartma's personal biography and open-source portfolio. 
 
 ## Positioning
 
-The site presents a young developer's public learning and contribution trail as a living open-source map: practical contributions and independent projects are the proof, not invented metrics or testimonials.
+The site introduces Ali Deniz first. Open-source work, NASA F Prime included, gets one calm section, not a list of pull requests.
 
 ## Operating Context
 
@@ -24,9 +24,9 @@ This is a static GitHub Pages site with no build system. Visitors may arrive fro
 
 ## Capabilities and Constraints
 
-- Preserve the confirmed biography, contribution descriptions, project names, and outbound links in the existing page.
-- Preserve Turkish and English language switching, automatic language detection, and light/dark theme preference.
-- Keep the implementation dependency-free and runnable as a single static page.
+- Preserve the confirmed project names and outbound links.
+- Preserve Turkish and English language switching and automatic language detection.
+- Keep it a static page with no build step. three.js is vendored in `js/`.
 - Do not invent clients, testimonials, metrics, dates, awards, or capabilities.
 
 ## Brand Commitments
