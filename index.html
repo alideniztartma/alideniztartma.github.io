@@ -4,11 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ali Deniz Tartma</title>
-<meta name="claude:search" content="Ali Deniz Tartma'nın tek sayfalık kişisel sitesi. Gerçek zamanlı 3D bir deniz üzerinde küçük teknesiyle bir robot yüzer; sayfa kaydıkça gündüzden gün batımına, su altına, yıldızlı geceye ve şafağa geçilir. Altında projeleri ve iletişim bilgileri var.">
+<meta name="claude:search" content="Ali Deniz Tartma'nın tek sayfalık kişisel sitesi. Tek parça, gerçek zamanlı bir 3D deniz: üstte teknesinde el sallayan bir robot, kaydırdıkça su çizgisi geçilir ve balıklar, balina, denizaltı ve denizanalarının yanından dibe inilir. Açık temada gündüz, koyu temada gece dalışı. Projeler ve iletişim var.">
 <meta name="description" content="Ben Ali Deniz Tartma. Lise öğrencisiyim. Yazılımı ve açık kaynağı seviyorum. NASA F´, React ve MDN gibi projelere küçük katkılarım var.">
 <meta name="author" content="Ali Deniz Tartma">
 <meta name="robots" content="index,follow,max-image-preview:large">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#4aa3f3">
 <link rel="canonical" href="https://alideniz.me/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon.png" type="image/png" sizes="192x192">
@@ -29,83 +29,86 @@
 <meta name="twitter:image" content="https://alideniz.me/og.png">
 <meta name="fediverse:creator" content="@aliden7z@mastodon.social">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://alideniz.me/#website","url":"https://alideniz.me/","name":"Ali Deniz Tartma","inLanguage":["tr","en"],"publisher":{"@id":"https://alideniz.me/#person"}},{"@type":"ProfilePage","@id":"https://alideniz.me/#profile","url":"https://alideniz.me/","name":"Ali Deniz Tartma","isPartOf":{"@id":"https://alideniz.me/#website"},"mainEntity":{"@id":"https://alideniz.me/#person"}},{"@type":"Person","@id":"https://alideniz.me/#person","name":"Ali Deniz Tartma","alternateName":["Ali Deniz","alideniztartma"],"url":"https://alideniz.me/","image":"https://github.com/alideniztartma.png","email":"mailto:tartma@alideniz.me","description":"Açık kaynak projelere katkı veren öğrenci geliştirici.","jobTitle":"Açık kaynak geliştirici","knowsAbout":["Open source","Linux","Python","JavaScript","React","NASA F´"],"sameAs":["https://github.com/alideniztartma","https://mastodon.social/@aliden7z"]}]}</script>
+<script>{let t;try{t=localStorage.getItem("tema")}catch{}if(t!=="acik"&&t!=="koyu")t=matchMedia("(prefers-color-scheme:dark)").matches?"koyu":"acik";document.documentElement.dataset.tema=t}</script>
 <style>
 @font-face{font-family:"Bricolage Grotesque";src:url(fonts/bricolage-grotesque-latin-opsz-normal.woff2) format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122}
 @font-face{font-family:"Bricolage Grotesque";src:url(fonts/bricolage-grotesque-latin-ext-opsz-normal.woff2) format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1E9F}
 @font-face{font-family:"Manrope";src:url(fonts/manrope-latin-wght-normal.woff2) format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122}
 @font-face{font-family:"Manrope";src:url(fonts/manrope-latin-ext-wght-normal.woff2) format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1E9F}
 @font-face{font-family:"DM Mono";src:url(fonts/dm-mono-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap;unicode-range:U+0000-00FF}
-:root{color-scheme:light;--ink:#1d1d1f;--soft:#6e6e73;--line:#d9d9de;--gri:#f5f5f7;--mavi:#0b57d0;--yan:max(22px,min(6vw,calc((100vw - 1240px)/2)))}
+:root{color-scheme:light;--ink:#0c1c2c;--mavi:#0b57d0;--g0:#4aa3f3;--g1:#d9effc;--r0:#1fa3bb;--r1:#0a76a4;--r2:#063b70;--r3:#04142f;--nokta:#00ab98;--yan:max(22px,min(6vw,calc((100vw - 1240px)/2)))}
+:root[data-tema=koyu]{color-scheme:dark;--ink:#fff;--g0:#071129;--g1:#1b3670;--r0:#0d4278;--r1:#0a2b5b;--r2:#071b41;--r3:#030a1c;--nokta:#71e4dc}
 *{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:#fff;color:var(--ink);font:500 17px/1.5 Manrope,system-ui,sans-serif;font-optical-sizing:auto;-webkit-font-smoothing:antialiased;overflow-x:clip}
+html{-webkit-text-size-adjust:100%;background:var(--g0)}
+body{margin:0;background:var(--r3);color:var(--ink);font:500 17px/1.5 Manrope,system-ui,sans-serif;font-optical-sizing:auto;-webkit-font-smoothing:antialiased;overflow-x:clip}
 h1,h2,h3,p,ul{margin:0;padding:0}ul{list-style:none}a{color:inherit;text-decoration:none}
 :focus-visible{outline:3px solid var(--mavi);outline-offset:4px;border-radius:8px}
-h1,h2,h3{font-family:"Bricolage Grotesque",Manrope,sans-serif}h1,h2{font-weight:700;letter-spacing:-.04em;line-height:1;text-wrap:balance}.nokta{color:#00ab98}
+h1,h2,h3{font-family:"Bricolage Grotesque",Manrope,sans-serif}h1,h2{font-weight:700;letter-spacing:-.04em;line-height:1;text-wrap:balance}.nokta{color:var(--nokta)}
 
-header,main,footer{position:relative;z-index:1}
+body{position:relative}header,main,footer{position:relative;z-index:1}
 .gec{position:absolute;left:16px;top:-80px;background:var(--ink);color:#fff;padding:12px 18px;border-radius:12px;z-index:9}.gec:focus{top:12px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
+<div id="deniz" aria-hidden="true"></div>
 <div id="olcek" aria-hidden="true" style="position:absolute;visibility:hidden;pointer-events:none;width:0;height:100vh;height:100svh"></div>
 <a class="gec" href="#icerik" data-i="skip">İçeriğe geç</a>
 
 <style>
-header{position:sticky;top:0;z-index:5;color:#0c1c2c;transition:color .5s}header::before{content:"";position:absolute;inset:0 0 -22px;z-index:-1;background:linear-gradient(#071433 62%,rgba(7,20,51,0));opacity:0;transition:opacity .25s;pointer-events:none}header.koyu::before{opacity:1}
+header{position:sticky;top:0;z-index:5;color:var(--ink);transition:color .5s}header::before{content:"";position:absolute;inset:0 0 -22px;z-index:-1;background:linear-gradient(var(--r2) 62%,transparent);opacity:0;transition:opacity .25s;pointer-events:none}header.koyu::before{opacity:1}
 header.acik{color:#fff;text-shadow:0 0 14px rgba(0,40,80,.55)}
 header nav{display:flex;align-items:center;gap:clamp(14px,3vw,34px);height:52px;padding:0 var(--yan);font-size:14px;font-weight:600}
-header a,header button{display:flex;align-items:center;min-height:44px;color:inherit}header .logo{margin-right:auto;font:500 14px "DM Mono",ui-monospace,monospace;letter-spacing:.04em}.logo span{color:#00ab98;margin-right:5px}header.acik .logo span{color:#71e4dc}
+header a,header button{display:flex;align-items:center;min-height:44px;color:inherit}header .logo{margin-right:auto;font:500 14px "DM Mono",ui-monospace,monospace;letter-spacing:.04em}.logo span{color:var(--nokta);margin-right:5px}header.acik .logo span{color:#71e4dc}
 header button{border:0;background:none;font:inherit;padding:0 4px;cursor:pointer}header a:hover,header button:hover{opacity:.62}
+#tema{width:32px;justify-content:center;padding:0}#tema svg{width:19px;height:19px;display:block}#tema .ay,[data-tema=koyu] #tema .gunes{display:none}[data-tema=koyu] #tema .ay{display:block}
 @media(max-width:560px){header .g{display:none}}
 </style>
 <header><nav aria-label="Ana menü">
-<a class="logo" href="#top" aria-label="Ali Deniz Tartma"><span>/</span>alideniz.me</a><a class="g" href="#nasa">NASA</a><a href="#proje" data-i="n2">Projeler</a><a href="#iletisim" data-i="n3">İletişim</a><button id="dil" type="button" lang="en" aria-label="Switch to English">EN</button>
+<a class="logo" href="#top" aria-label="Ali Deniz Tartma"><span>/</span>alideniz.me</a><a class="g" href="#nasa">NASA</a><a href="#proje" data-i="n2">Projeler</a><a href="#iletisim" data-i="n3">İletişim</a><button id="tema" type="button" aria-label="Koyu temaya geç"><svg class="ay" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M4.2 4.2l1.5 1.5M18.3 18.3l1.5 1.5M2.5 12h2M19.5 12h2M4.2 19.8l1.5-1.5M18.3 5.7l1.5-1.5"/></svg><svg class="gunes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 1 1 9.8 3.5a6.8 6.8 0 0 0 10.7 10.7Z"/></svg></button><button id="dil" type="button" lang="en" aria-label="Switch to English">EN</button>
 </nav></header>
 
 <main id="icerik">
 <style>
-[data-v=gunduz]{--ust:#90baee;--dip:#4bc8e3;--son:#9b77aa}[data-v=hatay]{--ust:#9b77aa;--dip:#7d4968;--son:#178fa5}[data-v=derin]{--ust:#178fa5;--dip:#40716c;--son:#091c3d}[data-v=gece]{--ust:#091c3d;--dip:#0d335b;--son:#031a40}[data-v=yildiz]{--ust:#031a40;--dip:#133257;--son:#cac7e7}[data-v=safak]{--ust:#cac7e7;--dip:#809fb3;--son:#cac7e7}@media(max-aspect-ratio:105/100){[data-v=gunduz]{--ust:#92baef;--dip:#3d88aa;--son:#8f6daa}[data-v=hatay]{--ust:#8f6daa;--dip:#6b3c5f;--son:#04879f}[data-v=derin]{--ust:#04879f;--dip:#a8b491;--son:#051939}[data-v=gece]{--ust:#051939;--dip:#021834;--son:#011536}[data-v=yildiz]{--ust:#011536;--dip:#172845;--son:#c0c1e7}[data-v=safak]{--ust:#c0c1e7;--dip:#427494;--son:#c0c1e7}}
-section{position:relative}section>*{position:relative;z-index:1}
-.arka{position:absolute!important;inset:0 0 -1px;z-index:0!important;overflow:hidden;background:linear-gradient(var(--ust) 40%,var(--dip) 78%)}.arka canvas{position:absolute;inset:0;width:100%;height:100%;display:block}.arka img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 0}
-.arka video{width:100%;height:100%;object-fit:cover;object-position:50% 0;display:block}
-.arka::before,.arka::after{content:"";position:absolute;left:0;right:0;z-index:1}.arka::before{top:0;height:15vh;background:linear-gradient(var(--ust),transparent)}.arka::after{bottom:0;height:24vh;background:linear-gradient(transparent,var(--son) 96%)}
-#top .arka::before,.son .arka::after{display:none}.son .arka{bottom:0}.erir{-webkit-mask-image:linear-gradient(transparent var(--m),#000 calc(var(--m) + 38px));mask-image:linear-gradient(transparent var(--m),#000 calc(var(--m) + 38px))}
-.k3{height:124vh;height:124svh;padding:0 var(--yan);color:#0c1c2c;transition:color .35s;text-shadow:0 0 26px rgba(255,255,255,.4)}
-.k3>.yazi{height:74vh;height:74svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}#top{margin-top:-52px}#top>.yazi{padding-top:26px}.k3.son{height:100vh;height:100svh}
-.k3.ak{color:#fff;text-shadow:0 1px 26px rgba(0,28,60,.42)}.k3 .git{text-shadow:none}
+#deniz{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none;background:linear-gradient(var(--g0),var(--g1) 50vh,var(--r0) 90vh,var(--r1) 26%,var(--r2) 55%,var(--r3) 94%)}
+#deniz canvas{position:absolute;top:0;left:0;width:100%;display:block;will-change:transform}#deniz img{position:absolute;left:0;width:100%;object-fit:cover;-webkit-mask-image:linear-gradient(transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(transparent,#000 9%,#000 91%,transparent)}
+#deniz img:first-child{object-position:50% 0;-webkit-mask-image:linear-gradient(#000 91%,transparent);mask-image:linear-gradient(#000 91%,transparent)}#deniz img:last-child{object-position:50% 100%;-webkit-mask-image:linear-gradient(transparent,#000 9%);mask-image:linear-gradient(transparent,#000 9%)}
+main{position:relative}section{position:relative}
+.erir{-webkit-mask-image:linear-gradient(transparent var(--m),#000 calc(var(--m) + 38px));mask-image:linear-gradient(transparent var(--m),#000 calc(var(--m) + 38px))}
+.k3{height:124vh;height:124svh;padding:0 var(--yan);color:#fff;text-shadow:0 1px 26px rgba(0,24,56,.45)}
+.k3>.yazi{height:74vh;height:74svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}#top{margin-top:-52px}#top>.yazi{height:56vh;height:56svh;padding-top:44px}.k3.son{height:100vh;height:100svh}
+#top{color:var(--ink);transition:color .5s;text-shadow:none}[data-tema=koyu] #top{text-shadow:0 1px 26px rgba(0,10,30,.5)}.k3 .git{text-shadow:none}
 .k3 h1{font-size:clamp(50px,8.6vw,136px)}.k3 h2{font-size:clamp(40px,6vw,94px)}
 .k3 p{margin-top:18px;font-size:clamp(18px,1.65vw,24px);line-height:1.42;letter-spacing:-.014em;font-weight:550;max-width:31em;text-wrap:balance;opacity:.9}
 .git{display:inline-flex;align-items:center;min-height:46px;margin-top:24px;padding:0 22px;border-radius:99px;background:#fff;color:#0c1c2c;font-size:16px;font-weight:550;letter-spacing:-.01em;transition:opacity .2s}.git:hover{opacity:.82}
 .son .m{display:inline-block;margin-top:20px;font-size:clamp(23px,2.5vw,36px);font-weight:620;letter-spacing:-.035em;border-bottom:2px solid currentColor;padding-bottom:3px}
 .son ul{display:flex;gap:26px;margin-top:12px;font-weight:550}.son li a{display:inline-flex;min-height:44px;align-items:center}.son a:hover{opacity:.65}
-@media(max-aspect-ratio:105/100){.k3>.yazi{height:62vh;height:62svh}.k3.sol h2{max-width:none}}
+@media(max-aspect-ratio:105/100){.k3>.yazi{height:64vh;height:64svh}#top>.yazi{height:58vh;height:58svh}.k3.sol h2{max-width:none}}
 @media(max-height:560px){.k3>.yazi{height:86vh;height:86svh}.k3 h1,.k3 h2{font-size:36px}.k3 p{font-size:16px;margin-top:8px}}
 </style>
-<section class="k3" id="top" data-v="gunduz"><div class="arka" aria-hidden="true"></div><div class="yazi">
+<section class="k3" id="top"><div class="yazi">
 <h1 data-i="h">Ben Ali Deniz<span class="nokta">.</span></h1>
 <p data-i="hp">Lise öğrencisiyim. Yazılımı ve açık kaynağı seviyorum.</p>
 </div></section>
 
-<section class="k3 ak" id="bilim" data-v="hatay"><div class="arka" aria-hidden="true"></div><div class="yazi">
+<section class="k3" id="bilim"><div class="yazi">
 <h2 data-i="a">#BilimKıvılcımı</h2>
 <p data-i="ap">Çocuklar bilimi ve kodlamayı ücretsiz öğrenebilsin diye takımımla geliştirdiğimiz site.</p>
 </div></section>
 
-<section class="k3 ak" id="linux" data-v="derin"><div class="arka" aria-hidden="true"></div><div class="yazi">
+<section class="k3" id="linux"><div class="yazi">
 <h2 data-i="c">Derine inmeyi severim.</h2>
 <p data-i="cp">Linux kullanıyorum, sistemleri kurcalıyorum. Küçük fikirleri çalışan araçlara dönüştürmek en sevdiğim iş.</p>
 </div></section>
 
-<section class="k3 ak" id="nasa" data-v="gece"><div class="arka" aria-hidden="true"></div><div class="yazi">
+<section class="k3" id="nasa"><div class="yazi">
 <h2 data-i="d">Açık kaynakta öğreniyorum.</h2>
 <p data-i="dp">NASA'nın uçuş yazılımı F Prime için <span data-nasa>5</span> küçük katkım oldu. Google Gemini, React ve MDN belgelerinde de birkaç hata düzelttim.</p>
 <a class="git" href="https://github.com/search?q=author%3Aalideniztartma+org%3Anasa+is%3Apr+is%3Amerged&amp;type=pullrequests" data-i="git">GitHub'da gör</a>
 </div></section>
 
 <style>
-.proje{min-height:124vh;min-height:124svh;padding:clamp(80px,12vh,130px) var(--yan) 30vh;color:#fff}
+.proje{padding:clamp(80px,12vh,130px) var(--yan) 34vh;color:#fff}
 .proje h2{font-size:clamp(38px,5vw,76px);text-align:center;margin-bottom:clamp(24px,4.4vh,46px)}
 .kartlar{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;max-width:1080px;margin:auto}
 .kart{grid-column:span 2;background:rgba(24,48,102,.84);border:1px solid rgba(190,212,255,.2);border-radius:26px;padding:24px;display:flex;flex-direction:column;overflow:hidden;color:#fff;transition:background .25s,border-color .25s}
@@ -120,7 +123,7 @@ section{position:relative}section>*{position:relative;z-index:1}
 .ico>*{position:absolute;inset:0;border-radius:24%;background:var(--k)}.ico.yu>*{border-radius:50%}.ico img{width:100%;height:100%;object-fit:cover;display:block;background:none}
 @media(max-width:860px){.kartlar{gap:12px}.kart,.kart:nth-child(-n+2){grid-column:span 6;display:grid;grid-template-columns:78px minmax(0,1fr);column-gap:18px;align-items:center;align-content:center;padding:18px 20px;border-radius:22px}.kart .sahne,.kart:nth-child(-n+2) .sahne{order:0;grid-column:1;grid-row:1/3;height:84px;margin:0}.kart .ico,.kart:nth-child(-n+2) .ico{--b:62px}.kart h3{align-self:end;font-size:21px}.kart p{align-self:start;margin-top:4px;font-size:15px;line-height:1.4}}
 </style>
-<section class="proje" id="proje" data-v="yildiz"><div class="arka" aria-hidden="true"></div>
+<section class="proje" id="proje">
 <h2 data-i="prT">Kendi projelerim</h2>
 <div class="kartlar">
 <a class="kart" href="https://alideniz.me/bilimkivilcimi/"><h3>#BilimKıvılcımı</h3><p data-i="p3">Hatay'daki çocuklar için ücretsiz bilim ve kodlama sitesi. 3D laboratuvarı ve öğretmenlere ders planları var.</p><div class="sahne"><div class="ico" style="--k:#a8481d" data-src="projects/bilimkivilcimi.webp"></div></div></a>
@@ -130,8 +133,8 @@ section{position:relative}section>*{position:relative;z-index:1}
 <a class="kart" href="https://github.com/alideniztartma/antiochrising-10947-website"><h3>Antioch Rising</h3><p data-i="p5">FRC #10947 robotik takımımızın iki dilli sitesi.</p><div class="sahne"><div class="ico yu" style="--k:#7d6a4c" data-src="projects/antioch.webp"></div></div></a>
 </div></section>
 
-<style>footer{position:absolute;left:0;right:0;bottom:0;padding:18px var(--yan) 22px;color:rgba(12,28,44,.82);font-size:14px;font-weight:500;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}</style>
-<section class="k3 son" id="iletisim" data-v="safak"><div class="arka" aria-hidden="true"></div><div class="yazi">
+<style>footer{position:absolute;left:0;right:0;bottom:0;padding:18px var(--yan) 22px;color:rgba(255,255,255,.72);font-size:14px;font-weight:500;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}</style>
+<section class="k3 son" id="iletisim"><div class="yazi">
 <h2 data-i="s">Bana yaz.</h2>
 <p data-i="sp">Bir proje, bir fikir ya da sadece selam için.</p>
 <a class="m" href="mailto:tartma@alideniz.me">tartma@alideniz.me</a>
@@ -148,10 +151,11 @@ const EN = { skip: 'Skip to content', n2: 'Projects', n3: 'Contact', h: 'I’m A
 const TR = {}; $$('[data-i]').forEach(e => TR[e.dataset.i] = e.innerHTML);
 let deniz = null, nasa = 5, dil = null; try { dil = localStorage.getItem('dil') } catch {}
 if (!dil) dil = /bot|crawl|spider|google/i.test(navigator.userAgent) || /^tr/i.test(navigator.language || 'tr') ? 'tr' : 'en';
+const kok = document.documentElement, koyu = () => kok.dataset.tema === 'koyu', temaAd = () => { $('#tema').setAttribute('aria-label', dil === 'en' ? (koyu() ? 'Switch to light theme' : 'Switch to dark theme') : (koyu() ? 'Açık temaya geç' : 'Koyu temaya geç')); $('meta[name=theme-color]').content = koyu() ? '#071129' : '#4aa3f3' };
 const say = () => $$('[data-nasa]').forEach(e => e.textContent = nasa);
 function setDil(d) {
   dil = d; const s = d === 'en' ? EN : TR; $$('[data-i]').forEach(e => { if (s[e.dataset.i]) e.innerHTML = s[e.dataset.i] }); document.documentElement.lang = d; say(); 
-  const b = $('#dil'); b.textContent = d === 'en' ? 'TR' : 'EN'; b.lang = d === 'en' ? 'tr' : 'en'; b.setAttribute('aria-label', d === 'en' ? 'Türkçeye geç' : 'Switch to English');
+  const b = $('#dil'); b.textContent = d === 'en' ? 'TR' : 'EN'; b.lang = d === 'en' ? 'tr' : 'en'; b.setAttribute('aria-label', d === 'en' ? 'Türkçeye geç' : 'Switch to English'); temaAd();
 }
 $('#dil').onclick = () => { setDil(dil === 'en' ? 'tr' : 'en'); try { localStorage.setItem('dil', dil) } catch {} };
 setDil(dil); $('#yil').textContent = new Date().getFullYear();
@@ -160,27 +164,33 @@ setDil(dil); $('#yil').textContent = new Date().getFullYear();
 $$('.ico').forEach(e => { let h = ''; for (let i = 0; i < 12; i++) h += `<span style="transform:translateZ(${i * 1.3 - 8}px)${i ? '' : ';filter:brightness(.7)'}"></span>`; e.innerHTML = h + `<img src="${e.dataset.src}" alt="" loading="lazy" style="transform:translateZ(8.8px)">` });
 $$('.kart').forEach(k => { k.addEventListener('pointermove', e => { if (e.pointerType !== 'mouse') return; const b = k.getBoundingClientRect(); k.style.setProperty('--x', ((e.clientX - b.left) / b.width - .5) * 44); k.style.setProperty('--y', ((e.clientY - b.top) / b.height - .5) * 34) }); k.addEventListener('pointerleave', () => { k.style.setProperty('--x', 0); k.style.setProperty('--y', 0) }) });
 
-// ---- kaydırma: bölümler arasında gün döner, kamera gezer ----
-const secs = $$('section[data-v]'), kutu = secs.map(s => s.querySelector('.yazi')), ust = $('header'), koyuSahne = ['hatay', 'derin', 'gece', 'yildiz']; let yer = [], vh = innerHeight, bekle = 0, ustS = null, kartAlt = 0;
-const olc = () => { vh = innerHeight; const y = scrollY; yer = secs.map(s => { const b = s.getBoundingClientRect(); return [b.top + y, b.bottom + y] }); kartAlt = $('.kartlar').getBoundingClientRect().bottom + y; deniz?.olc(); kaydir() };
+// ---- kaydırma: deniz tek parça, sayfa kaydıkça dibe inilir ----
+const secs = $$('main > section'), kutu = secs.map(s => s.querySelector('.yazi')), ust = $('header'), denizKap = $('#deniz'); let yer = [], vh = innerHeight, bekle = 0, ustS = null, kartUst = 0, kartAlt = 0;
+const sayfa = () => { const t = id => $(id).offsetTop + $('main').offsetTop; return { w: kok.clientWidth, h: $('#olcek').offsetHeight, boy: document.body.offsetHeight, yer: { bilim: t('#bilim'), derin: t('#linux'), nasa: t('#nasa'), proje: t('#proje'), son: t('#iletisim') } } };
+let sonBoy = ''; const olc = () => { vh = $('#olcek').offsetHeight; const y = scrollY; yer = secs.map(s => s.getBoundingClientRect().top + y); const q = $('.kartlar').getBoundingClientRect(); kartUst = q.top + y; kartAlt = q.bottom + y; const b = kok.clientWidth + 'x' + vh + 'x' + document.body.offsetHeight; if (b !== sonBoy) { sonBoy = b; deniz?.olc() } if (film) filmYer(); kaydir() };
 function kaydir() {
-  bekle = 0; const y = scrollY, n = Math.max(0, yer.findLastIndex(k => k[0] <= y + 26));
+  bekle = 0; const y = scrollY;
   // yazılar üst menünün altına girerken yumuşakça erir
-  kutu.forEach((e, i) => { if (!e) return; const m = Math.round(y - yer[i][0]) + (i ? 34 : 86), v = m > 34 && m < vh ? m + 'px' : ''; if (e.m !== v) { e.m = v; e.style.setProperty('--m', v || '-60px'); e.classList.toggle('erir', !!v) } });
-  const k = (koyuSahne.includes(secs[n].dataset.v) || (n === 0 && y > vh * .52) ? 'acik' : '') + (y > yer[4][0] + 24 && y < kartAlt - 30 ? ' koyu' : ''); if (k !== ustS) ust.className = ustS = k;
+  kutu.forEach((e, i) => { if (!e) return; const m = Math.round(y - yer[i]) + (i ? 34 : 86), v = m > 34 && m < vh ? m + 'px' : ''; if (e.m !== v) { e.m = v; e.style.setProperty('--m', v || '-60px'); e.classList.toggle('erir', !!v) } });
+  const k = (koyu() || y > vh * .8 ? 'acik' : '') + (y > kartUst - 150 && y < kartAlt - 30 ? ' koyu' : ''); if (k !== ustS) ust.className = ustS = k;
 }
 addEventListener('scroll', () => bekle ||= requestAnimationFrame(kaydir), { passive: true }); addEventListener('resize', olc); new ResizeObserver(olc).observe(document.body);
-// ---- ekran kartı kullanılamıyorsa: aynı sahnelerin hazır, hafif videoları ----
-const dik = matchMedia('(max-aspect-ratio:105/100)').matches ? '-dik' : '', sade = matchMedia('(prefers-reduced-motion:reduce)').matches, zorla = /[?&]zorla/.test(location.search);
-let film = false; function filmAc() {
-  if (film) return; film = true; deniz?.stop(); deniz = null;
-  const goz = new IntersectionObserver(L => L.forEach(({ target: v, isIntersecting: g }) => { if (dik || sade) return; if (g) { if (!v.src) v.src = v.dataset.src; v.play().catch(() => { }) } else v.pause() }), { rootMargin: '30% 0px' });
-  secs.forEach(s => { const v = document.createElement('video'); v.muted = v.loop = v.playsInline = true; v.preload = 'none'; v.poster = `film/${s.dataset.v}${dik}.webp`; v.dataset.src = `film/${s.dataset.v}.mp4`; s.querySelector('.arka').replaceChildren(v); goz.observe(v) });
+
+// ---- tema: cihaza uyar, düğmeyle değişir ----
+let elle = null; try { elle = localStorage.getItem('tema') } catch {}
+function setTema(t) { kok.dataset.tema = t; temaAd(); kaydir(); deniz?.tema(t === 'koyu'); if (film) filmAc() }
+$('#tema').onclick = () => { elle = koyu() ? 'acik' : 'koyu'; try { localStorage.setItem('tema', elle) } catch {} setTema(elle) };
+matchMedia('(prefers-color-scheme:dark)').addEventListener('change', e => { if (!elle) setTema(e.matches ? 'koyu' : 'acik') });
+
+// ---- ekran kartı kullanılamıyorsa: aynı denizin hazır resmi ----
+const dik = matchMedia('(max-aspect-ratio:105/100)').matches ? '-dik' : '', zorla = /[?&]zorla/.test(location.search);
+let film = null; const parcalar = ['ust', 'bilim', 'derin', 'nasa', 'proje', 'son'];
+function filmYer() { const n = yer.length, boy = document.body.offsetHeight; film?.forEach((im, i) => { const a = i ? yer[i] - vh * .12 : 0, b = i < n - 1 ? yer[i + 1] + vh * .12 : boy; im.style.top = a + 'px'; im.style.height = b - a + 'px' }) }
+function filmAc() {
+  deniz?.stop(); deniz?.sil(); deniz = null; film = parcalar.map((p, i) => { const im = new Image(); im.alt = ''; im.loading = i ? 'lazy' : 'eager'; im.decoding = 'async'; im.src = `film/${koyu() ? 'gece' : 'gunduz'}-${p}${dik}.webp`; return im }); filmYer(); denizKap.replaceChildren(...film);
 }
-// her bölümün altında aynı sahnenin resmi durur: tuval bir an boş kalsa bile ekran siyah olmaz
-const cizim = secs.map(s => { const im = new Image(), cv = document.createElement('canvas'); im.alt = ''; im.loading = 'lazy'; im.src = `film/${s.dataset.v}${dik}.webp`; s.querySelector('.arka').append(im, cv); return { ad: s.dataset.v, el: s, cv, ekran: () => $('#olcek').offsetHeight } });
 let deneme = 0; function kur() {
-  try { deniz = createDeniz({ bolum: cizim, yavas: filmAc, zorla, dongu: +(location.search.match(/film=(\d+)/) || [])[1] || 0, koptu: () => { deniz = null; ++deneme < 4 ? setTimeout(kur, 700 * deneme) : filmAc() } }); window.__deniz = deniz } catch (e) { console.info('Hafif görünüm:', e.message); filmAc() }
+  try { deniz = createDeniz({ kap: denizKap, sayfa, yavas: filmAc, zorla, gece: koyu(), koptu: () => { deniz = null; ++deneme < 4 ? setTimeout(kur, 700 * deneme) : filmAc() } }); window.__deniz = deniz } catch (e) { console.info('Hafif görünüm:', e.message); filmAc() }
 }
 kur();
 // eski sitedeki bağlantılar yeni bölümlere gitsin
